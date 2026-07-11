@@ -36,10 +36,6 @@ features:
     details: 基于 AI 的代码转换工具，Vue2 升级 Vue3、React 类组件升级函数组件 
     link: https://gausstool.github.io/code-tools/
   - icon: 🛠️
-    title: Debug Tools
-    details: 文本比对、文本字节大小、URL 解析、时间戳处理
-    link: https://gausstool.github.io/debug-tools/
-  - icon: 🛠️
     title: Math Tools
     details: 绘制数学函数曲线
     link: https://gausstool.github.io/math-tools/
