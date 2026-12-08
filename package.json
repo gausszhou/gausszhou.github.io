@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "author": "gausszhou",
   "private": true,
+  "packageManager": "pnpm@11.22.0",
   "scripts": {
     "dev": "vitepress dev docs --host",
     "build": "vitepress build docs",
