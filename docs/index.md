@@ -43,6 +43,26 @@ features:
     title: Avatar Tools
     details: 随机头像生成器
     link: https://gausszhou.github.io/avatar-tools
+  - icon: 🛠️
+    title: Debug Tools
+    details: 文本、URL、Base64、SQL、HTTP 等常用调试工具
+    link: https://gausszhou.github.io/debug-tools/
+  - icon: 🛠️
+    title: Diff Tools
+    details: 基于 Monaco 的文本与代码差异对比
+    link: https://gausszhou.github.io/diff-tools/
+  - icon: 🛠️
+    title: Log Tools
+    details: JSONL、Nginx 日志解析与过滤
+    link: https://gausszhou.github.io/log-tools/
+  - icon: 🛠️
+    title: Semver Tools
+    details: 语义化版本号校验与 major/minor/patch 自动计算
+    link: https://gausszhou.github.io/semver-tools/
+  - icon: 🛠️
+    title: Converter
+    details: JSON、YAML、CSV、TS、SQL、URL、Base64 等格式互转
+    link: https://gausszhou.github.io/converter/
 
 ---
 
