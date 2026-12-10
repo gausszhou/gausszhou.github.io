@@ -23,6 +23,18 @@ hero:
       text: vue-drag-resize-rotate
       link: https://github.com/gausszhou/vue-drag-resize-rotate
 features:
+  - icon: 🎮
+    title: NES Emulator
+    details: 从零手写的红白机模拟器，支持拖入 ROM 即玩
+    link: https://gausszhou.github.io/game-emulator-nes-js/
+  - icon: 🎮
+    title: C64 Emulator
+    details: 从零手写的 Commodore 64 模拟器，可启动 BASIC
+    link: https://gausszhou.github.io/game-emulator-c64-js/
+  - icon: 🎮
+    title: CHIP-8 Emulator
+    details: CHIP-8 模拟器，内置 Pong、太空侵略者、俄罗斯方块
+    link: https://gausszhou.github.io/game-emulator-chip8-js/
   - icon: 🛠️
     title: JSON Tools
     details: JSON 压缩、格式化、递归解析、转换成 TS 类型
